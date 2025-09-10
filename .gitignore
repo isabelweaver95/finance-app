@@ -1,0 +1,21 @@
+# macOS / VS Code
+.DS_Store
+.vscode/
+
+# Python
+ml/.venv/
+ml/__pycache__/
+ml/*.pyc
+ml/.pytest_cache/
+ml/.ipynb_checkpoints
+
+# .NET / EF
+Finance.Api/bin/
+Finance.Api/obj/
+*.user
+*.suo
+
+# Node (if you add a front-end later)
+node_modules/
+dist/
+.env
